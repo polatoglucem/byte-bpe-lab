@@ -1,0 +1,47 @@
+[
+  {
+    "requested_vocab": 256,
+    "actual_vocab": 256,
+    "held_out_bytes": 374,
+    "held_out_tokens": 374,
+    "bytes_per_token": 1.0,
+    "training_ms": 0.04,
+    "exact_roundtrip": true
+  },
+  {
+    "requested_vocab": 288,
+    "actual_vocab": 288,
+    "held_out_bytes": 374,
+    "held_out_tokens": 209,
+    "bytes_per_token": 1.789,
+    "training_ms": 9.19,
+    "exact_roundtrip": true
+  },
+  {
+    "requested_vocab": 320,
+    "actual_vocab": 320,
+    "held_out_bytes": 374,
+    "held_out_tokens": 161,
+    "bytes_per_token": 2.323,
+    "training_ms": 9.99,
+    "exact_roundtrip": true
+  },
+  {
+    "requested_vocab": 384,
+    "actual_vocab": 338,
+    "held_out_bytes": 374,
+    "held_out_tokens": 153,
+    "bytes_per_token": 2.444,
+    "training_ms": 10.58,
+    "exact_roundtrip": true
+  },
+  {
+    "requested_vocab": 512,
+    "actual_vocab": 338,
+    "held_out_bytes": 374,
+    "held_out_tokens": 153,
+    "bytes_per_token": 2.444,
+    "training_ms": 11.56,
+    "exact_roundtrip": true
+  }
+]
